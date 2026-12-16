@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+*.xlsx
+*.log
+
+# Testing
+.pytest_cache/
+
+# Environment files
+.env
